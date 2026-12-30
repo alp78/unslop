@@ -4,7 +4,7 @@
   "version": "0.2.1",
   "description": "Edits finished French texts so that their reader can use them, and checks that no price, date or condition changed on the way.",
   "author": {
-    "name": "PERINGER",
+    "name": "Alexis Peringer",
     "url": "https://github.com/alp78"
   },
   "homepage": "https://github.com/alp78/unslop/tree/main/plugins/unslop-fr",
