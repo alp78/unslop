@@ -7,8 +7,9 @@ permissions:
   contents: read
 jobs:
   scripts:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04    # the newest image has no Python 3.9 any more
     strategy:
+      fail-fast: false
       matrix:
         python: ["3.9", "3.13"]
     steps:
