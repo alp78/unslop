@@ -1,7 +1,7 @@
 {
   "name": "unslop-fr",
   "displayName": "Unslop French",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Edits finished French texts so that their reader can use them, and checks that no price, date or condition changed on the way.",
   "author": {
     "name": "PERINGER",
@@ -10,6 +10,7 @@
   "homepage": "https://github.com/alp78/unslop/tree/main/plugins/unslop-fr",
   "repository": "https://github.com/alp78/unslop",
   "license": "Apache-2.0",
+  "privacyPolicyUrl": "https://github.com/alp78/unslop/blob/main/PRIVACY.md",
   "keywords": [
     "writing",
     "editing",

@@ -59,6 +59,8 @@ The plugins contain instructions for Claude and no program. They collect no data
 
 Claude edits the files you name. Before that, it puts a copy of the original in a temporary folder on your computer and leaves it there, so that the two versions can be compared and the first one recovered.
 
+[Privacy policy](PRIVACY.md)
+
 ## Limits
 
 - Stock phrases are only the surface. In 224 French texts written by language models with no style instruction, the scanner in `tools` found nothing certain in 114. A clean scan proves nothing, which is why the reading comes first.

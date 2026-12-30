@@ -23,11 +23,13 @@ You get a short report: the main changes, what was removed, and the facts that n
 
 One skill, which is text only: the method, a catalogue of machine habits in English, and worked examples.
 
-## Data
+## Privacy
 
 The plugin contains instructions for Claude and no program. It collects no data and connects to no service. Claude can open a source that you named and can start a second agent as a reader.
 
 Claude edits the files you name. Before that, it puts a copy of the original in a temporary folder on your computer and leaves it there, so that the two versions can be compared and the first one recovered.
+
+[Privacy policy](https://github.com/alp78/unslop/blob/main/PRIVACY.md)
 
 ## Limits
 

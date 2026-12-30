@@ -25,11 +25,13 @@ Un court compte rendu présente les principaux changements et les passages suppr
 
 Un seul skill, composé uniquement de textes. Il réunit la méthode et un catalogue des tics d’écriture machine en français, complétés par des exemples corrigés.
 
-## Données
+## Confidentialité
 
 L’extension contient des consignes pour Claude et aucun programme. Elle ne collecte aucune donnée et ne se connecte à aucun service. Claude peut ouvrir une source que vous avez citée et demander une relecture à un second agent.
 
 Claude modifie les fichiers que vous indiquez. Une copie de l’original est d’abord placée dans un dossier temporaire de votre ordinateur, où elle reste. Elle sert à comparer les deux versions et à retrouver la première.
+
+[Politique de confidentialité](https://github.com/alp78/unslop/blob/main/PRIVACY.md#politique-de-confidentialité)
 
 ## Limites
 
@@ -37,7 +39,7 @@ Claude fait la comparaison lui-même et peut manquer un détail. Relisez les chi
 
 ## English summary
 
-Type `/unslop-fr` with a file or a folder, or ask in your own words. The plugin holds one skill, which is text only. It collects no data and connects to no service. Claude can open a source that you named and can start a second agent as a reader. Before an edit, it leaves a copy of the original in a temporary folder on your computer.
+Type `/unslop-fr` with a file or a folder, or ask in your own words. The plugin holds one skill, which is text only. It collects no data and connects to no service. Claude can open a source that you named and can start a second agent as a reader. Before an edit, it leaves a copy of the original in a temporary folder on your computer. [Privacy policy](https://github.com/alp78/unslop/blob/main/PRIVACY.md)
 
 ## Licence
 
