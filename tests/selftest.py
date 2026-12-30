@@ -12,7 +12,7 @@ import sys
 import tempfile
 from pathlib import Path
 
-HERE = Path(__file__).resolve().parents[1] / "plugins/unslop-fr/skills/unslop-fr/scripts"
+HERE = Path(__file__).resolve().parents[1] / "tools"
 sys.path.insert(0, str(HERE))
 sys.dont_write_bytecode = True
 from facts import compare  # noqa: E402

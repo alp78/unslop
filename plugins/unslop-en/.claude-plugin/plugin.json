@@ -1,7 +1,7 @@
 {
   "name": "unslop-en",
   "displayName": "Unslop English",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Edits finished English texts so that their reader can use them, and checks that no price, date or condition changed on the way.",
   "author": {
     "name": "PERINGER",

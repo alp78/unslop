@@ -39,31 +39,30 @@ Each plugin works on its own. Then type the command with a file or a folder, or 
 2. **Read the substance.** Each paragraph has to survive four questions, such as "could a competitor print this sentence unchanged?" and "how do we know?".
 3. **Put the text in order.** An explanation opens on its subject, a report on the decision it needs.
 4. **Rewrite the sentences** from their meaning, with a catalogue of habits and worked examples in the language of the text.
-5. **Check the result.** A script compares the figures, dates, names, quotations and conditions of the two versions. For a longer text, a second agent reads the new version without knowing what changed.
+5. **Check the result.** Claude compares the two versions in both directions, from the figures and dates to conditions such as "unless". For a longer text, a second agent reads the new version without knowing what changed.
 6. **Report** the main changes and the facts that need your answer. Nothing is committed, published or sent unless you ask.
 
 When a detail is missing, the plugins leave a visible gap and ask you. They are told never to invent a figure, a client or a quotation. A sound text is left alone.
 
-## Scripts
+## Optional scripts
 
-Each plugin holds the same two Python scripts. They need Python 3.9 or later and nothing else.
+The plugins contain text only, because the plugin directory accepts scripts only from verified organisations. Two Python scripts that do part of the work mechanically are in [tools](tools), for use on their own. They need Python 3.9 or later and nothing else.
 
-- `scan.py` lists candidates: stock phrases, vague verbs, and the constructions that a text or a whole site uses again and again.
-- `facts.py` compares two versions and prints what was added, what was lost, and the sentences whose "not", "unless" or "must" has disappeared.
+- `python3 tools/scan.py page.md` lists candidates: stock phrases, vague verbs, and the constructions that a text or a whole folder uses again and again.
+- `python3 tools/facts.py old.md new.md` compares two versions and prints what was added, what was lost, and the sentences whose "not", "unless" or "must" has disappeared.
 
-Both exit with code 2 when they could not read a file, so that a check that did not run never looks like a clean one.
+Both read the files you name and print to the terminal. They write nothing, use no network and start no other program. They exit with code 2 when they could not read a file, so that a check that did not run never looks like a clean one.
 
 ## Privacy
 
-The scripts read the files you name and print to the terminal. They write nothing, use no network and start no other program. The plugins collect no data and connect to no service. Claude itself handles your text under the terms of your Claude plan. The skill can also ask Claude to open a source you named, or to start a second agent as a reader.
+The plugins contain instructions for Claude and no program. They collect no data and connect to no service. Claude itself handles your text under the terms of your Claude plan. The skill can also ask Claude to open a source you named, or to start a second agent as a reader.
 
 Claude edits the files you name. Before that, it puts a copy of the original in a temporary folder on your computer and leaves it there, so that the two versions can be compared and the first one recovered.
 
 ## Limits
 
-- The scanner finds surface habits only. In 224 French texts written by language models with no style instruction, it found nothing certain in 114. A clean scan proves nothing, which is why the reading comes first.
-- It also marks good sentences. Every line it prints is a candidate to look at.
-- The fact check compares words. It can stop on a harmless rewording, and it cannot tell that a figure now stands next to the wrong claim.
+- Stock phrases are only the surface. In 224 French texts written by language models with no style instruction, the scanner in `tools` found nothing certain in 114. A clean scan proves nothing, which is why the reading comes first.
+- Claude makes the comparison itself, so it can miss a detail. Reread the figures and the conditions of a text that commits you, or run `facts.py`.
 - The plugins are not made to get past an AI detector.
 
 ## Tests
@@ -74,7 +73,7 @@ python3 tests/check_repo.py
 tests/run_evals.sh fr --help
 ```
 
-The first two check the scripts and the packaging. The third runs the [test cases](evals) through Claude Code and uses your own account.
+The first two check the scripts and the contents of the plugins. The third runs the [test cases](evals) through Claude Code and uses your own account.
 
 The French figure above comes from the [public corpus of slopcheck-fr](https://github.com/tns-research/slopcheck-fr). As a control, the scanner finds 6 certain hits in the 64,863 words of Darwin's book on worms, and none in a chapter by the naturalist Jean-Henri Fabre.
 
