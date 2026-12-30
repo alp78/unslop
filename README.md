@@ -57,6 +57,8 @@ Both exit with code 2 when they could not read a file, so that a check that did 
 
 The scripts read the files you name and print to the terminal. They write nothing, use no network and start no other program. The plugins collect no data and connect to no service. Claude itself handles your text under the terms of your Claude plan. The skill can also ask Claude to open a source you named, or to start a second agent as a reader.
 
+Claude edits the files you name. Before that, it puts a copy of the original in a temporary folder on your computer and leaves it there, so that the two versions can be compared and the first one recovered.
+
 ## Limits
 
 - The scanner finds surface habits only. In 224 French texts written by language models with no style instruction, it found nothing certain in 114. A clean scan proves nothing, which is why the reading comes first.

@@ -33,13 +33,15 @@ Les programmes demandent Python 3.9 ou une version plus récente. Sans Python, C
 
 Les programmes lisent les fichiers que vous indiquez et affichent leur résultat. Ils n’écrivent aucun fichier, n’utilisent pas le réseau et ne lancent aucun autre programme. L’extension ne collecte aucune donnée et ne se connecte à aucun service. Claude peut ouvrir une source que vous avez citée et demander une relecture à un second agent.
 
+Claude modifie les fichiers que vous indiquez. Une copie de l’original est d’abord placée dans un dossier temporaire de votre ordinateur, où elle reste. Elle sert à comparer les deux versions et à retrouver la première.
+
 ## Limites
 
 Le programme de recherche ne voit que la surface du texte et signale aussi de bonnes phrases. Dans 224 textes français écrits par des modèles de langage sans consigne de style, il ne trouve rien de certain dans 114. La comparaison des faits porte sur les mots et non sur le sens. L’extension ne traduit pas et n’est pas conçue pour tromper un détecteur d’IA. Pour un texte anglais, utilisez [unslop-en](https://github.com/alp78/unslop/tree/main/plugins/unslop-en).
 
 ## English summary
 
-Type `/unslop-fr` with a file or a folder, or ask in your own words. The plugin holds one skill and two Python scripts (3.9 or later). The scripts read the files you name and print to the terminal. They write nothing, use no network and start no other program. The plugin collects no data and connects to no service. Claude can open a source that you named and can start a second agent as a reader.
+Type `/unslop-fr` with a file or a folder, or ask in your own words. The plugin holds one skill and two Python scripts (3.9 or later). The scripts read the files you name and print to the terminal. They write nothing, use no network and start no other program. The plugin collects no data and connects to no service. Claude can open a source that you named and can start a second agent as a reader. Before an edit, it leaves a copy of the original in a temporary folder on your computer.
 
 ## Licence
 

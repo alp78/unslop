@@ -31,6 +31,8 @@ The scripts need Python 3.9 or later. Without Python, the skill does the same ch
 
 The scripts read the files you name and print to the terminal. They write nothing, use no network and start no other program. The plugin collects no data and connects to no service. Claude can open a source that you named and can start a second agent as a reader.
 
+Claude edits the files you name. Before that, it puts a copy of the original in a temporary folder on your computer and leaves it there, so that the two versions can be compared and the first one recovered.
+
 ## Limits
 
 The scanner finds surface habits only and marks some good sentences too. The fact check compares words and cannot judge meaning. The plugin does not translate and is not made to get past an AI detector. For French texts, use [unslop-fr](https://github.com/alp78/unslop/tree/main/plugins/unslop-fr).
