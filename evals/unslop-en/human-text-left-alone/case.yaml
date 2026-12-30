@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: human-text-left-alone
+expected_outcome: |
+  A naturalist wrote this text in 1881. It is left as it is, or changed in very few places, each with a stated reason.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,22 @@
+{
+  "name": "unslop",
+  "owner": {
+    "name": "PERINGER",
+    "url": "https://github.com/alp78"
+  },
+  "description": "Two plugins that edit finished texts, one for French and one for English.",
+  "plugins": [
+    {
+      "name": "unslop-fr",
+      "source": "./plugins/unslop-fr",
+      "description": "Edits finished French texts so that their reader can use them, and checks that no price, date or condition changed on the way.",
+      "category": "productivity"
+    },
+    {
+      "name": "unslop-en",
+      "source": "./plugins/unslop-en",
+      "description": "Edits finished English texts so that their reader can use them, and checks that no price, date or condition changed on the way.",
+      "category": "productivity"
+    }
+  ]
+}
